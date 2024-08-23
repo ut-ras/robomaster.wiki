@@ -1,4 +1,3 @@
-# Setting up the repository
 The following tools will be needed for our project:
 * [VS Code](https://code.visualstudio.com/): a extensible code editor and IDE. This is where you will spend most of your time while working on the project. It has a ton of useful functionality built-in, and there is a large library of extensions which make our workflows easier.
 * [Git](https://git-scm.com/): an open-source industry standard tool for version control. Git allows us to keep track of changes we make, handle conflicts when multiple people edit the same files, and organize our work into units called "branches".
