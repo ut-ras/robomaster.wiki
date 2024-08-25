@@ -11,11 +11,14 @@ Our project is built around two important libraries:
 * [modm](https://github.com/modm-io/modm): A library generator for ARM Cortex-M devices. It provides a ton of important boilerplate code, including hardware abstraction layers (HALs) for common chips, drivers for interfacing with hardware, communication protocols like CAN and UART, etc.
 
 ### File structure
-The code we mainly focus on is in the `ut-robomaster/src/` directory. There, you'll find the following folders and files:
-* `communication/`: Communication between the MCU and various other components like CV boards.
-* `drivers/`: Custom drivers for hardware components which aren't covered by modm or Taproot.
-* `robots/`: Constants and configuration for specific robots.
-* `subsystems/`: Logic for the major components (subsystems) of the robots. These include chassis (wheels), turret (yaw and pitch), flywheels (firing projectiles), and agitator (feeding projectiles).
-* `utils/`: Various utility functions and classes used by other parts of the code.
-* `drivers.hpp`: The `Drivers` class contains references to important hardware drivers which are used all over the code. It is inherited from `tap::Drivers` and thus includes common drivers provided by Taproot, in addition to our own.
-* `main.cpp`: This is the starting point of the code. Hardware is initialized, IO is processed, and the command scheduler is run in a loop.
+The primary folder we'll be working in is `ut-robomaster/src/`. There, you'll find the following folders and files:
+
+| Name             | Description |
+| ---------------- | ----------- |
+| `communication/` | Communication between the MCU and various other components like CV boards. |
+| `drivers/`       | Custom drivers for hardware components which aren't covered by modm or Taproot. |
+| `robots/`        | Constants and configuration for specific robots. |
+| `subsystems/`    | Logic for the major components (subsystems) of the robots. These include chassis (wheels), turret (yaw and pitch), flywheels (firing projectiles), and agitator (feeding projectiles) |
+| `utils/`         | Various utility functions and classes used by other parts of the code. |
+| `drivers.hpp`    | The `Drivers` class contains references to important hardware drivers which are used all over the code. It is inherited from `tap::Drivers` and thus includes common drivers provided by Taproot, in addition to our own. |
+| `main.cpp`       | This is the starting point of the code. Hardware is initialized, IO is processed, and the command scheduler is run in a loop. |
