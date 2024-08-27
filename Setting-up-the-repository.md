@@ -1,3 +1,4 @@
+### Tools
 The following tools will be needed for our project:
 * [VS Code](https://code.visualstudio.com/): a extensible code editor and IDE. This is where you will spend most of your time while working on the project. It has a ton of useful functionality built-in, and there is a large library of extensions which make our workflows easier.
 * [Git](https://git-scm.com/): an open-source industry standard tool for version control. Git allows us to keep track of changes we make, handle conflicts when multiple people edit the same files, and organize our work into units called "branches".
@@ -6,6 +7,7 @@ The following tools will be needed for our project:
 _Note: VS Code is strongly preferred for consistency and ease-of-use; however, other IDEs like vim can be used if you prefer -- just keep in mind that they will require more work on your part to set up.
 Feel free to contact a firmware lead for help._
 
+### Steps
 Follow these steps to setup the project on your local machine:
 * Install the tools listed above. For Podman Desktop, follow [these instructions](https://podman-desktop.io/docs/installation) for your OS, and ensure Podman is running before continuing.
 * Download the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension for VS Code.
@@ -18,4 +20,5 @@ Follow these steps to setup the project on your local machine:
 
 Done! Everything is now set up and you're ready to start developing :tada: :tada:
 
+### Issues
 If you run into any issues along the way, feel free to reach out in the #firmware channel on Discord.
