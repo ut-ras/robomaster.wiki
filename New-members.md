@@ -23,6 +23,7 @@ To start, here are some helpful resources:
 * [C++ Tutorial for Beginners - Full Course (4hr video)](https://www.youtube.com/watch?v=vLnPwxZdW4Y)
 * [GeeksForGeeks C++ Tutorial](https://www.geeksforgeeks.org/c-plus-plus)
 * [Git Tutorial for Beginners: Learn Git in 1 Hour](https://www.youtube.com/watch?v=8JJ101D3knE)
+* [Learn Git Branching (visual and interactive)](https://learngitbranching.js.org/)
 * [GitHub Docs "About Git"](https://docs.github.com/en/get-started/using-git/about-git)
 
 Of course, feel free to find your own tutorials in whichever format suits you. You don't need to be proficient to start contributing, but it may take some time to become familiar enough to start, so learn however you learn best and have fun with it!
