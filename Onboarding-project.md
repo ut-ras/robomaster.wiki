@@ -17,5 +17,5 @@ git checkout origin/training/flywheels
 ```
 Next, head to the `src/subsystems/flywheel/` directory and start coding! :computer: 
 
-Once you're done, double check that your code builds without any errors, and then send a message in #firmware. During the next meeting, we'll test your code on a physical robot, and if everything works as intended then you pass! :tada: :tada:
+Once you're done, double check that your code builds without any errors, and then send a message in #firmware. During the next meeting, we'll test your code on a physical robot. If everything works as intended, then you'll have completed your orientation and will be ready to start contributing! :star: :tada:
 
