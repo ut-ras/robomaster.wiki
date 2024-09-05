@@ -29,4 +29,10 @@ To start, here are some helpful resources:
 Of course, feel free to find your own tutorials in whichever format suits you. You don't need to be proficient to start contributing, but it may take some time to become familiar enough to start, so learn however you learn best and have fun with it!
 
 ### Next steps
+Review the following wiki pages:
+* [[Project overview]]
+* [[Code structure]]
+* [[Building and flashing code]]
+* [[Additional resources]]
+
 Once you're ready, continue on to the [[Onboarding project]]!
