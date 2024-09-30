@@ -1,3 +1,6 @@
+:warning: Before powering on a robot, ensure you have read the [safety notice](https://github.com/ut-ras/robomaster/wiki/Safety-notice) and understand the risks involved.
+
+### Steps
 To power on a robot and ensure proper calibration, do the following:
 
 1. Point the turret down and towards the front of the robot (usually opposite of the battery).
