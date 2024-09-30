@@ -1,4 +1,4 @@
-:warning: Before powering on a robot, ensure you have read the [safety notice](https://github.com/ut-ras/robomaster/wiki/Safety-notice) and understand the risks involved.
+:warning: Before powering on a robot, ensure you have read the [[safety notice]] and understand the risks involved.
 
 ### Steps
 To power on a robot and ensure proper calibration, do the following:
