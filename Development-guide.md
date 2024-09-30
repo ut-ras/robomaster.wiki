@@ -26,3 +26,6 @@ Once you have identified an [issue](#issues) in the project and want to contribu
   >Finally, once all changes have been approved, they will be merged into `develop`!
 
 *Note: you are always free to create multiple branches and work on several issues at the same time; however, be aware that merge conflicts may occur if you change the same file in separate branches.*
+
+### Naming Conventions
+In order to facilitate a clear development history, please keep commit messages and branch names concise yet informative. You can find information on [helpful naming conventions here](https://github.com/naming-convention/naming-convention-guides/blob/master/git/README.md).
