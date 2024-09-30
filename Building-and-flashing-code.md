@@ -7,6 +7,7 @@ Flashing is the process of sending your built code to a robot's MCU for executio
 In order to connect to the robots, you will need an `ssh.config` file in the base of the repository; this file contains connection information for each robot. *If you are a Stampede member, head to the #firmware channel in Discord and check the pinned messages for one titled **SSH Config**.*
 
 Before flashing:
+* Review the [safety notice](https://github.com/ut-ras/robomaster/wiki/Safety-notice) and be sure you understand the potential risks.
 * Ensure the robot is [[powered on|Powering on the robots]] and connected to the network.
 * [Build your code](#building) for the type of robot you intend to work with.
 
