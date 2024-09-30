@@ -9,14 +9,21 @@ Feel free to contact a firmware lead for help._
 
 ### Steps
 Follow these steps to setup the project on your local machine:
-* Install the tools listed above. For Podman Desktop, follow [these instructions](https://podman-desktop.io/docs/installation) for your OS, and ensure Podman is running before continuing.
-* Download the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension for VS Code.
-* Open VS Code's settings (Ctrl+Comma), then find `Dev Containers: Docker Path` and set it to `podman`.
-* Clone the repository. You can do this in VS Code by opening the command palette (F1), searching for "Git Clone", and entering `https://github.com/ut-ras/robomaster.git` for the URL. Alternatively, open a terminal and run `git clone https://github.com/ut-ras/robomaster.git` in the directory of your choice.
-* Open the new `robomaster` repository folder in VS Code.
-* Click `Reopen in Container` when prompted, or find `Dev Containers: Reopen in Container` in the command palette (F1) to setup and launch the container.
-* Try building the project with `Tasks: Run Build Task` or (Ctrl+Shift+B). Select a robot type and wait for compilation to finish. If everything went well, you should see a message like `scons: done building targets.`
-* When opening the project in the future, make sure Podman is running and use the Dev Container in VS Code.
+1. Install the tools [listed above](#tools). For Podman Desktop, follow [these instructions](https://podman-desktop.io/docs/installation) for your OS, and ensure Podman is running before continuing.
+2. Download the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension for VS Code.
+3. Open the VS Code settings (Ctrl+Comma), and set the following:
+
+   | Option                               | Value                    |
+   | ------------------------------------ | ------------------------ |
+   | Dev Containers: Docker Path          | `podman`                 |
+   | Dev Containers: Execute In WSL       | Disabled                 |
+   | Dev Containers: Execute In WSLDistro | `podman-machine-default` |
+4. Clone the repository.
+   * You can do this in VS Code by opening the command palette (F1), searching for "Git Clone", and entering `https://github.com/ut-ras/robomaster.git` for the URL. Alternatively, open a terminal and run `git clone https://github.com/ut-ras/robomaster.git` in the directory of your choice.
+5. Open the new `robomaster` repository folder in VS Code.
+6. Click `Reopen in Container` when prompted, or find `Dev Containers: Reopen in Container` in the command palette (F1) to setup and launch the container.
+7. Try building the project with `Tasks: Run Build Task` or (Ctrl+Shift+B). Select a robot type and wait for compilation to finish. If everything went well, you should see a message like `scons: done building targets.`
+8. When opening the project in the future, make sure Podman is running and use the Dev Container in VS Code.
 
 Done! Everything is now set up and you're ready to start developing :tada: :tada:
 
