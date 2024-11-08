@@ -1,7 +1,7 @@
 ## presetup:
 - turn on the robot
 - plug in everything (laptop, bot, vtm, router)
--- note: connections are: power<->router, power<->laptop, power<->vtm, controller<->laptop, vtm<->laptop, laptop<->router (ethernet)
+    - note: connections are: power<->router, power<->laptop, power<->vtm, controller<->laptop, vtm<->laptop, laptop<->router (ethernet)
 - reference this video to setup the robots connection: https://drive.google.com/file/d/1nonHTODZ3eu1ZWjRVAvBIFOl1RdnFCEC/view?usp=sharing
 - when the light on the shooter barrel is green, the vtm is connected
 
