@@ -1,5 +1,5 @@
 ### Setting up the Hardware
-1. Connect power to the laptop and turn it on. (The battery drains fast.)
+1. Turn on the laptop, and connect the charger (the laptop is old so the battery drains fast).
 2. Connect power to the router and turn it on.
 3. Connect the laptop to the router via Ethernet.
 4. Connect the VTM Receiver to the laptop via USB, and then connect the VTM Receiver to power.
