@@ -10,12 +10,12 @@
    - [A video of the process can be found here](https://drive.google.com/file/d/1nonHTODZ3eu1ZWjRVAvBIFOl1RdnFCEC/view?usp=sharing).
 
 ### Running the Software
-1. Start the Server and wait for a Chinese UI to open (this is the actual server)
-2. Launch the Server UI and choose a suitable resolution (this is a special client for controlling the server and starting matches etc.)
-3. Launch the Client and select 1920x1080 resolution (use an external monitor if needed)
-4. Make sure English is selected in the top-right corner, and then click the "Client"
-4. Wait for the VTM to connect -- a live camera feed will appear in the Client window
-5. Check that all the lights in the lower left-hand corner are green (except RC, which is the controller)
+1. Start the Server and wait for a Chinese UI to open (this is the actual server).
+2. Launch the Server UI and choose a suitable resolution (this is a special client for controlling the server and starting matches etc.).
+3. Launch the Client and select 1920x1080 resolution (use an external monitor if needed).
+4. Make sure English is selected in the top-right corner, and then click the "Client".
+4. Wait for the VTM to connect -- a live camera feed will appear in the Client window.
+5. Check that all the lights in the lower left-hand corner are green (except RC, which is the controller).
 6. Once everything looks good and is connected, turn on the controller and begin testing (the RC light will turn green here).
 
 ### Notes
