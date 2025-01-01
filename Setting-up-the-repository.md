@@ -10,6 +10,7 @@ Feel free to contact a firmware lead for help._
 ### Steps
 Follow these steps to setup the project on your local machine:
 1. Install the tools [listed above](#tools). For Podman Desktop, follow [these instructions](https://podman-desktop.io/docs/installation) for your OS, and ensure Podman is running before continuing.
+   * **Important**: When setting up your [Podman Machine](https://podman-desktop.io/docs/podman/creating-a-podman-machine) on Windows or MacOS, make sure that "Machine with root privileges" is **disabled**.
 2. Download the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension for VS Code.
 3. Open the VS Code settings (Ctrl+Comma), and set the following:
 
