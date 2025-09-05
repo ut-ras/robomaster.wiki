@@ -7,6 +7,7 @@ The following tools will be needed for our project:
 _Note: VS Code is strongly preferred for consistency and ease-of-use; however, other IDEs like vim can be used if you prefer -- just keep in mind that they will require more work on your part to set up.
 Feel free to contact a firmware lead for help._
 
+
 ### Steps
 Follow these steps to setup the project on your local machine:
 1. Install the tools [listed above](#tools). For Podman Desktop, follow [these instructions](https://podman-desktop.io/docs/installation) for your OS, and ensure Podman is running before continuing.
@@ -27,6 +28,11 @@ Follow these steps to setup the project on your local machine:
 8. When opening the project in the future, make sure Podman is running and use the Dev Container in VS Code.
 
 Done! Everything is now set up and you're ready to start developing :tada: :tada:
+
+### Videos
+- podman setup: https://drive.google.com/file/d/1rBxBQlAxCa_G4Pou0QM9RU5XyjE1f-s9/view?usp=sharing
+- vscode setup: https://drive.google.com/file/d/1l58dz6a39702DYNaP3czT0qIzcnFHIf6/view?usp=sharing
+
 
 ### Issues
 If you run into any issues along the way, feel free to reach out in the #firmware channel on Discord.
